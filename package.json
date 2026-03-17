@@ -1,0 +1,24 @@
+{
+  "name": "learning",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuanpaZurita11/Learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JuanpaZurita11/Learning/issues"
+  },
+  "homepage": "https://github.com/JuanpaZurita11/Learning#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
